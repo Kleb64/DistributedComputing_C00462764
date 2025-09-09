@@ -1,1 +1,50 @@
-
+    1  sudo apt-get install tmux
+    2  sudo yum install tmux
+    3  sudo yum install tmux~
+    4  sudo yum install tmux
+    5  sudo yum install git
+    6  ls
+    7  rm
+    8  dir
+    9  mkdir Test
+   10  ls
+   11  cat
+   12  ls
+   13  df
+   14  ds
+   15  du
+   16  cd Test
+   17  head
+   18  ls -al
+   19  pwd
+   20  cat > meow
+   21  pwd
+   22  ls
+   23  head meow
+   24  date
+   25  cal
+   26  w
+   27  whoami
+   28  more meow
+   29  head meow
+   30  tail meow
+   31  cp meow meow2
+   32  ls
+   33  ping host
+   34  whois domin
+   35  whois domain
+   36  pss
+   37  ps
+   38  top
+   39  df
+   40  du
+   41  free
+   42  uptime
+   43  help cat
+   44  help help
+   45  cat help
+   46  git config --global user.name "Kleb64"
+   47  git config --global user.email "supermariolittlebeaned@gmail.com"
+   48  git config --global credential.helper store
+   49  history
+   50  history > logs.txt
